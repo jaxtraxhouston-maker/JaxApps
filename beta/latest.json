@@ -1,0 +1,12 @@
+{
+ "app": "LumiCue",
+ "version": "0.13.0",
+ "minShell": "0.12.0",
+ "date": "2026-12-19T18:18:35.172Z",
+ "notes": "Beta. Ask LumiCue (Lights view): named light groups, quick commands like \"house lights white\", an optional Claude light helper that makes looks and cues from a request, and a DMX check after every change. Tested in software only.",
+ "url": "LumiCue-0.13.0.lcupdate",
+ "sha256": "c9ff4db5432bdcec90a32d54ed60d63242deca05d30b19de38fc90c7cac2d418",
+ "fullUrl": "LumiCue-0.13.0-full.lcupdate",
+ "fullSha256": "c798c2a87252be1089d0f1446f7e93f77196d6b94289c5db311d16604283bc72",
+ "channel": "beta"
+}
