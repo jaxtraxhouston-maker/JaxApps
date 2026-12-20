@@ -1,12 +1,12 @@
 {
  "app": "LumiCue",
- "version": "0.13.0",
+ "version": "0.14.0",
  "minShell": "0.12.0",
- "date": "2026-12-19T18:18:35.172Z",
- "notes": "Beta. Ask LumiCue (Lights view): named light groups, quick commands like \"house lights white\", an optional Claude light helper that makes looks and cues from a request, and a DMX check after every change. Tested in software only.",
- "url": "LumiCue-0.13.0.lcupdate",
- "sha256": "c9ff4db5432bdcec90a32d54ed60d63242deca05d30b19de38fc90c7cac2d418",
- "fullUrl": "LumiCue-0.13.0-full.lcupdate",
- "fullSha256": "c798c2a87252be1089d0f1446f7e93f77196d6b94289c5db311d16604283bc72",
+ "date": "2026-12-20T16:11:53.247Z",
+ "notes": "Beta. Windows: the Enttec connects directly. ATEM Mini plus phone cameras from a Windows PC. Mixer audio: every USB channel, a channel picker and a clear input check. Mixer setup guide for popular consoles. A first-launch tour (Help menu or the ? button). Blue, black and light themes. Record every mixer channel to its own WAV file. Keys: Delete, arrow keys through songs and cues, Select All. Spaces (save a room's setup) and template files. Tested in software only.",
+ "url": "LumiCue-0.14.0.lcupdate",
+ "sha256": "f956ac6453d9792dc55d9fddd9a530da3be0184429ae20448940f55c81f14592",
+ "fullUrl": "LumiCue-0.14.0-full.lcupdate",
+ "fullSha256": "3ad7148a0a8c8d138fab369353354ad3d71c4bf33c271fa704fc310390ee686e",
  "channel": "beta"
 }
