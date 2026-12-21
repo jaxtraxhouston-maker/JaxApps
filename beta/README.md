@@ -6,4 +6,4 @@ Update link for LumiCue (Presenter > Updates):
 
 https://raw.githubusercontent.com/jaxtraxhouston-maker/JaxApps/main/beta/latest.json
 
-Current beta: LumiCue 0.14.0.
+Current beta: LumiCue 0.16.0.

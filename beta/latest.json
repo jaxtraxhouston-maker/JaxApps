@@ -1,12 +1,12 @@
 {
  "app": "LumiCue",
- "version": "0.14.0",
+ "version": "0.16.0",
  "minShell": "0.12.0",
- "date": "2026-12-20T16:11:53.247Z",
- "notes": "Beta. Windows: the Enttec connects directly. ATEM Mini plus phone cameras from a Windows PC. Mixer audio: every USB channel, a channel picker and a clear input check. Mixer setup guide for popular consoles. A first-launch tour (Help menu or the ? button). Blue, black and light themes. Record every mixer channel to its own WAV file. Keys: Delete, arrow keys through songs and cues, Select All. Spaces (save a room's setup) and template files. Tested in software only.",
- "url": "LumiCue-0.14.0.lcupdate",
- "sha256": "f956ac6453d9792dc55d9fddd9a530da3be0184429ae20448940f55c81f14592",
- "fullUrl": "LumiCue-0.14.0-full.lcupdate",
- "fullSha256": "3ad7148a0a8c8d138fab369353354ad3d71c4bf33c271fa704fc310390ee686e",
+ "date": "2026-12-21T00:38:15.378Z",
+ "notes": "Android phone app: LumiCue shows a connect code on the iPad remote and Cameras tabs for the LumiCue Remote app. Also everything from 0.15: Make slides with AI, presenter notes, pictures and layouts on slides, sounds, question slides with phone answers, transitions, timers on slides.",
+ "url": "LumiCue-0.16.0.lcupdate",
+ "sha256": "e02cf326239b81a67eca9a24766d607f7036aeb726648220d6d1c57973abf742",
+ "fullUrl": "LumiCue-0.16.0-full.lcupdate",
+ "fullSha256": "3278c264e3fb22d8e0de84817aad7bf571baa922bb6b2e0f7132d544fa529848",
  "channel": "beta"
 }
