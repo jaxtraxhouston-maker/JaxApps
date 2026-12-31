@@ -1,5 +1,4 @@
 # The JaxApps website is the "site" folder. LumiCue's updates in "beta" are separate.
 [build]
   publish = "site"
-  # Skip the build when only other folders changed. With no earlier build to compare, both refs are the same commit, so build.
-  ignore = "[ \"$CACHED_COMMIT_REF\" != \"$COMMIT_REF\" ] && git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- site netlify.toml"
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- site netlify.toml"
