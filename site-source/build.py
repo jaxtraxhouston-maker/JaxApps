@@ -37,15 +37,6 @@ APPS = [
          ('Easy to start', 'A short tour walks new volunteers through it the first time it opens.')],
   shots=[('lumicue-slides.jpg', 'Each slide can fire its own lighting look')],
   extra='<h2>Where it stands</h2><p>LumiCue 0.16 is in beta. Test it with your own lights before you count on it for a service.</p>'),
- dict(id='prompt-mixer', name='Prompt mixer', group='Production', status='Prototype', a='#ff9a80', b='#ff5140', ink='#240b07', img='mixer.jpg', alt='Prompt mixer after typing the piano sounds muddy, with the EQ change listed',
-  line='Say what sounds wrong. The EQ makes the change and tells you what it did.',
-  short='Type “the piano sounds muddy” and see the fix, with undo.',
-  cta=('Ask about Prompt mixer', f'mailto:{EMAIL}?subject=Prompt%20mixer'),
-  feats=[('Plain words', 'Describe the problem the way you would say it out loud.'),
-         ('You see every change', 'Each move is listed with the frequency and amount, and can be undone.'),
-         ('Real mixer controls', 'Faders, mute, solo, meters and an EQ curve you can drag yourself.'),
-         ('Your own tracks', 'Try it on the demo band or load your own recordings.')],
-  shots=[], extra='<h2>Where it stands</h2><p>This is a working prototype, not a finished product. It runs in the browser and does not control a live sound console.</p>'),
  dict(id='bandcamz', name='BandCamz', group='Creativity', status='Beta', a='#dd2e86', b='#8a0a4e', ink='#ffffff', img='bandcamz-camera.jpg', alt='BandCamz recording a band, with the wide and vertical frames marked and a sound meter',
   line='Film the band from every phone at once.',
   short='Each phone records wide and vertical together, and everyone in the band gets every angle.',
@@ -57,6 +48,15 @@ APPS = [
          ('One sound for every angle', 'Put one person’s sound on another phone’s video, lined up for you.'),
          ('Uploads while you record', 'Takes go to the cloud as you film, and everyone in the band can download them.')],
   shots=[('bandcamz-hub.jpg', 'The hub, with every camera recording')], extra='<h2>Where it stands</h2><p>BandCamz is in beta. It runs in the browser: open it on a phone, then add it to the Home Screen.</p>'),
+ dict(id='prompt-mixer', name='Prompt mixer', group='Creativity', status='Prototype', a='#ff9a80', b='#ff5140', ink='#240b07', img='mixer.jpg', alt='Prompt mixer after typing the piano sounds muddy, with the EQ change listed',
+  line='Say what sounds wrong. The EQ makes the change and tells you what it did.',
+  short='Type “the piano sounds muddy” and see the fix, with undo.',
+  cta=('Ask about Prompt mixer', f'mailto:{EMAIL}?subject=Prompt%20mixer'),
+  feats=[('Plain words', 'Describe the problem the way you would say it out loud.'),
+         ('You see every change', 'Each move is listed with the frequency and amount, and can be undone.'),
+         ('Real mixer controls', 'Faders, mute, solo, meters and an EQ curve you can drag yourself.'),
+         ('Your own tracks', 'Try it on the demo band or load your own recordings.')],
+  shots=[], extra='<h2>Where it stands</h2><p>This is a working prototype, not a finished product. It runs in the browser and does not control a live sound console.</p>'),
  dict(id='slideact', name='SlideAct', group='Creativity', status='In testing', a='#6d5cff', b='#3426c4', ink='#ffffff', img='slideact.jpg', alt='SlideAct screen where students type a class code to join', tall=True,
   line='Turn a slide deck into a lesson students answer.',
   short='Students join with a code. The teacher sees who got it before the bell.',
@@ -117,14 +117,14 @@ index = f"""<header class="console">{nav()}
 <button type="button" class="arrow prev" aria-label="Previous app"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="arrow next" aria-label="Next app"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
 <div class="infos" aria-live="polite">{''.join(info(k, a) for k, a in enumerate(CONSOLE))}</div></header>
 <main><p class="lead">JaxApps makes software for the people running the service, the band and the classroom.</p>
-<div class="day" id="production"><h2>Production</h2><p>Planning, slides, lights and sound for churches and ministries.</p></div>
+<div class="day" id="production"><h2>Production</h2><p>Planning, slides and lights for churches and ministries.</p></div>
 <div class="grid">{''.join(map(panel, production))}</div>
-<div class="day" id="creativity"><h2>Creativity</h2><p>Band videos, lessons and small classroom tools, built by a teacher who uses them.</p></div>
+<div class="day" id="creativity"><h2>Creativity</h2><p>Band videos, sound mixing, lessons and small classroom tools, built by a teacher who uses them.</p></div>
 <div class="grid">{''.join(map(panel, creativity))}</div>
 <section id="tools" style="{tint(TOOLBOX)}"><h2>Small classroom tools</h2><ul>{''.join(f'<li><img src="img/{i}" alt="{n}" loading="lazy"><h3>{n}</h3><p>{t}</p></li>' for i, n, t in TOOLS)}</ul></section>
 <section class="who" id="contact"><div><h2>Who makes these</h2><p>I’m Jamaal Walker. I teach science in Houston and help run services at church, and I kept needing tools that didn’t exist or cost too much. So I started building them.</p><p>Everything here is marked with where it really stands: live, in beta, in testing or a prototype.</p></div>
 <div><h2>Get in touch</h2><p>Questions, bugs, ideas, or a church or classroom that wants to try something:</p><p><a class="mail" href="mailto:{EMAIL}">{EMAIL}</a></p></div></section></main>"""
-out = {'index.html': page('JaxApps', 'Software for churches, bands and classrooms: ServIt, LumiCue, Prompt mixer, BandCamz and SlideAct, made in Houston.', index, '<script src="app.js"></script>')}
+out = {'index.html': page('JaxApps', 'Software for churches, bands and classrooms: ServIt, LumiCue, BandCamz, Prompt mixer and SlideAct, made in Houston.', index, '<script src="app.js"></script>')}
 for a in APPS:
     shots = ''.join(f'<figure{" class=ph" if "ticket" in i else ""}><img src="img/{i}" alt="{c}" loading="lazy"><figcaption>{c}</figcaption></figure>' for i, c in a['shots'])
     out[a['id'] + '.html'] = page(f"{a['name']} | JaxApps", a['line'], f"""<header class="console app" style="{tint(a)}">{nav(a['id'])}<div class="hero"><div class="card" data-off="0">{tile(a['id'], a['a'], a['b'])}</div><div><span class="chip">{a['status']}</span><h1>{mark(a)}</h1><p>{a['line']}</p><p class="s">{a['short']}</p><a class="b" href="{a['cta'][1]}">{a['cta'][0]}</a></div></div></header>
